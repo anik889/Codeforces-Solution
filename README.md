@@ -126,9 +126,9 @@ SYSTEM MODE      : CONTINUOUS UPGRADE
 <!-- DASHBOARD_START -->
 | Metric | Value |
 |:--|:--|
-| Total Problems Solved | `416` |
-| Total Contests Joined | `71` |
+| Total Problems Solved | `419` |
+| Total Contests Joined | `72` |
 | Current Focus Range | `1200 – 1600` |
-| Strongest Area | `Math (154 problems)` |
+| Strongest Area | `Math (158 problems)` |
 | Weakest Area | `To Be Updated` |
 <!-- DASHBOARD_END -->
